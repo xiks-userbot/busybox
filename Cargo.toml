@@ -1,0 +1,13 @@
+[package]
+name = "busybox"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "Modular BusyBox UNIX stream utilities plugin for Xiks"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+xiks-sdk = { git = "https://github.com/xiks-userbot/xiks-sdk" }
+xiks-types = { git = "https://github.com/xiks-userbot/xiks-types" }
